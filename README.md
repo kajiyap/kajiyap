@@ -56,6 +56,40 @@ Iniciei meus estudos de forma autodidata ainda no ensino médio e, ao longo da g
 # 📌 Projetos em Destaque
 
 <details>
+<summary><strong>💳 Parcella — Plataforma de Gestão de Pagamentos e Assinaturas</strong></summary>
+
+<br>
+
+Sistema SaaS focado em gestão de pagamentos, assinaturas, recorrência e integrações financeiras.
+
+### Stack
+Next.js • NestJS • Neon/PostgreSQL • Upstash/QStash • Asaas • Hotmart • Omie
+
+### Funcionalidades
+- Gestão de pagamentos recorrentes
+- Fluxos de Pix Automático
+- Processamento de webhooks
+- Integrações financeiras
+- Painéis administrativos
+- Filas assíncronas e workflows
+- Reconciliação de dados financeiros
+
+### Minhas contribuições
+
+- Participação na migração arquitetural de Hotmart para Asaas
+- Implementação de fluxos de cobranças recorrentes com idempotência
+- Desenvolvimento de sistemas resilientes de webhooks e filas assíncronas
+- Implementação de workflows utilizando Upstash/QStash
+- Desenvolvimento de integrações com Omie, Hotmart, Asaas e ClickSign
+- Investigação e correção de inconsistências financeiras e divergências de dados
+- Desenvolvimento de ferramentas administrativas e monitoramento de webhooks
+- Participação na evolução da arquitetura fullstack em Next.js para separação frontend + API NestJS
+
+</details>
+
+---
+
+<details>
 <summary><strong>💸 RefundMe — Sistema de Reembolso Corporativo</strong></summary>
 
 <br>
