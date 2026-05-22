@@ -47,7 +47,7 @@ Atualmente, desde janeiro de 2026, atuo como **Desenvolvedor Fullstack Júnior**
 
 ## 🎓 Formação
 
-Graduando em **Análise e Desenvolvimento de Sistemas** pela **FATEC-SJC**.
+Graduado em **Análise e Desenvolvimento de Sistemas** pela **FATEC-SJC**.
 
 Iniciei meus estudos de forma autodidata ainda no ensino médio e, ao longo da graduação, participei de projetos acadêmicos em parceria com empresas, desenvolvendo aplicações completas com foco em desenvolvimento fullstack, APIs, dashboards, sistemas corporativos e inteligência artificial.
 
