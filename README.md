@@ -28,8 +28,8 @@ Comecei automatizando planilhas com Python e Excel num setor administrativo. Hoj
 | --- | --- |
 | 🏢 **Onde** | Fabersoft Tecnologia (software house) · desde 06/2026 |
 | 💼 **Cargo** | Desenvolvedor Fullstack Pleno |
-| 🏭 **ERP** | Sistema para distribuidoras e extrusoras de alumínio (Vite + NestJS) |
-| 📡 **Radar de Licitação** | Acompanhamento de oportunidades em licitações (Next.js + NestJS) |
+| 🏭 **Mensura** | [ERP](https://mensura.app.br) para distribuidoras de alumínio, vidro e ferragem (Vite + NestJS) |
+| 📡 **Licita** | [Radar de Licitação](https://licita.radisa.com.br/): editais do PNCP com análise por IA (Next.js + NestJS) |
 | 🤖 **Como trabalho** | IA no fluxo de desenvolvimento, com o mesmo rigor de revisão e testes |
 | 📚 **Estudando** | Testes automatizados com Jest, AWS, mensageria e arquitetura backend |
 
@@ -107,7 +107,7 @@ flowchart LR
 ## 💼 Experiência profissional
 
 **Desenvolvedor Fullstack Pleno · Fabersoft Tecnologia** · 06/2026 – atual
-ERP para distribuidoras e extrusoras de alumínio (Vite + NestJS), Radar de Licitação (Next.js + NestJS), modelagem de dados em PostgreSQL, integrações com APIs externas e desenvolvimento em time AI First.
+[Mensura](https://mensura.app.br), ERP para distribuidoras de alumínio, vidro e ferragem (Vite + NestJS), e [Licita](https://licita.radisa.com.br/), radar de licitações do PNCP com análise de editais por IA (Next.js + NestJS), modelagem de dados em PostgreSQL, integrações com APIs externas e desenvolvimento em time AI First.
 
 **Engenheiro de Software Júnior · Acelera Concursos** · 01/2026 – 06/2026
 Aplicações com Next.js e NestJS, APIs REST e o SaaS Parcella: migração de Hotmart para Asaas, cobranças recorrentes e Pix Automático com idempotência, webhooks resilientes e filas com Upstash/QStash, integrações com Omie, Hotmart, Asaas e ClickSign.
@@ -160,11 +160,13 @@ SaaS de pagamentos, assinaturas, recorrência e integrações financeiras.
 </details>
 
 <details>
-<summary><strong>🏭 ERP para Distribuidoras e Extrusoras de Alumínio — Fabersoft</strong></summary>
+<summary><strong>🏭 Mensura — ERP para Distribuidoras de Alumínio, Vidro e Ferragem</strong></summary>
 
 <br>
 
-ERP voltado às rotinas operacionais e de gestão de distribuidoras e extrusoras de alumínio.
+ERP voltado às rotinas operacionais e de gestão de distribuidoras de alumínio, vidro e ferragem, com pedidos, itens e totais.
+
+🔗 https://mensura.app.br
 
 **Stack:** Vite • NestJS • PostgreSQL • TypeScript
 
@@ -176,11 +178,13 @@ ERP voltado às rotinas operacionais e de gestão de distribuidoras e extrusoras
 </details>
 
 <details>
-<summary><strong>📡 Radar de Licitação — Fabersoft</strong></summary>
+<summary><strong>📡 Licita — Radar de Licitação</strong></summary>
 
 <br>
 
-Sistema para acompanhamento de oportunidades em licitações.
+Plataforma que acompanha o PNCP, encontra os editais do perfil de cada empresa e mostra prazos, exigências e riscos, com análise de editais por IA.
+
+🔗 https://licita.radisa.com.br/
 
 **Stack:** Next.js • NestJS • TypeScript
 
